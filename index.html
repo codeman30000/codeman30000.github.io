@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Juan Víctor Zelaya · Desarrollador full-stack y de datos</title>
+<meta name="description" content="Desarrollador full-stack y de datos en Bolivia. Plataformas SaaS, bots de WhatsApp, automatización con IA y data warehouses. Disponible para proyectos freelance.">
+<meta property="og:title" content="Juan Víctor Zelaya · Desarrollador full-stack y de datos">
+<meta property="og:description" content="Plataformas SaaS, bots de WhatsApp, automatización con IA y data warehouses. Disponible para proyectos freelance.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%2314b8a6'/><text x='16' y='22' font-family='Arial' font-weight='700' font-size='15' text-anchor='middle' fill='%230b1220'>JZ</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a href="#" class="logo"><span class="logo-mark">JZ</span> Juan Víctor Zelaya</a>
+    <nav>
+      <a href="#servicios">Servicios</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#stack">Stack</a>
+      <a href="#contacto" class="btn btn-sm">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero wrap">
+  <p class="eyebrow"><span class="dot"></span> Disponible para proyectos freelance · Remoto desde Bolivia</p>
+  <h1>Construyo software que <span class="accent">opera negocios reales</span>.</h1>
+  <p class="lead">Soy desarrollador full-stack y de datos. Diseño y entrego plataformas SaaS, bots de WhatsApp,
+    automatizaciones con IA y data warehouses, desde la arquitectura hasta producción.</p>
+  <div class="hero-cta">
+    <a href="#contacto" class="btn">Hablemos de tu proyecto</a>
+    <a href="#proyectos" class="btn btn-ghost">Ver proyectos</a>
+  </div>
+  <ul class="stats">
+    <li><strong>12+</strong><span>proyectos entregados o en curso</span></li>
+    <li><strong>47M</strong><span>filas migradas y conciliadas en un DWH</span></li>
+    <li><strong>24 min → 39 s</strong><span>carga diaria optimizada</span></li>
+    <li><strong>24/7</strong><span>bots de atención en WhatsApp</span></li>
+  </ul>
+</section>
+
+<section id="servicios" class="section wrap">
+  <h2 class="section-title">Qué puedo hacer por ti</h2>
+  <div class="grid grid-3">
+    <article class="service">
+      <div class="icon">⚙️</div>
+      <h3>Aplicaciones web y SaaS</h3>
+      <p>Backoffices, paneles y plataformas multi-cliente con React o Next.js y APIs en FastAPI. Autenticación, roles, seguridad por fila y despliegue.</p>
+    </article>
+    <article class="service">
+      <div class="icon">💬</div>
+      <h3>Bots y automatización</h3>
+      <p>Bots de WhatsApp con derivación a humanos, cobros por QR, encuestas y campañas. Flujos con n8n, Chatwoot e integraciones con CRM.</p>
+    </article>
+    <article class="service">
+      <div class="icon">🤖</div>
+      <h3>IA aplicada</h3>
+      <p>Generación de contenido con Gemini, OCR y validación de documentos, análisis de datos con agentes de IA. Siempre con revisión humana donde importa.</p>
+    </article>
+    <article class="service">
+      <div class="icon">📊</div>
+      <h3>Datos y BI</h3>
+      <p>Data warehouses con arquitectura medallón y dbt, extracción desde ERPs como SAP Business One, KPIs con definición oficial y datos conciliados.</p>
+    </article>
+    <article class="service">
+      <div class="icon">🔁</div>
+      <h3>Migraciones y modernización</h3>
+      <p>Llevo sistemas heredados (ASP.NET, SSIS, SQL Server) a stacks modernos, con ingeniería inversa de reglas y sin perder datos.</p>
+    </article>
+    <article class="service">
+      <div class="icon">🚀</div>
+      <h3>Infraestructura y despliegue</h3>
+      <p>Docker, VPS, Cloudflare, Render y Supabase. Entornos separados, CI y documentación para que tu equipo pueda operar lo que entrego.</p>
+    </article>
+  </div>
+</section>
+
+<section id="proyectos" class="section wrap">
+  <h2 class="section-title">Proyectos destacados</h2>
+  <p class="section-sub">Varios son productos de clientes o sistemas internos: el código es privado, pero puedo mostrarlos en una llamada.</p>
+
+  <div class="filters" role="tablist">
+    <button class="chip active" data-filter="all">Todos</button>
+    <button class="chip" data-filter="saas">SaaS y web</button>
+    <button class="chip" data-filter="bots">Bots y automatización</button>
+    <button class="chip" data-filter="ia">IA</button>
+    <button class="chip" data-filter="datos">Datos</button>
+  </div>
+
+  <div class="grid grid-2 projects">
+
+    <article class="project featured" data-tags="datos ia">
+      <div class="project-head">
+        <span class="tag">Data engineering</span>
+        <span class="date">2026 · en curso</span>
+      </div>
+      <h3>Data warehouse moderno para una cadena de retail</h3>
+      <p>Rediseño completo del DWH de una cadena de retail con 10 sucursales y venta a crédito. Nueva base con arquitectura medallón (bronce → plata → oro), extracción en Python desde SAP Business One y transformación en dbt, reemplazando ~95 paquetes SSIS sin pruebas.</p>
+      <ul class="bullets">
+        <li>Autor del brief técnico y de las decisiones de arquitectura.</li>
+        <li>Modelo dimensional con ~20 hechos y 12 dimensiones: ventas, inventario, costo de reposición, compras, créditos, cobranza y cartera.</li>
+        <li>Migración de 47 M de filas de historia, conciliada al 0,009 %; carga diaria de 24 min a 39 s.</li>
+        <li>Pruebas de datos, tests unitarios y end-to-end, lint de SQL, pre-commit y certificación por cifra.</li>
+        <li>Desarrollo guiado por specs (~20 features) con agentes de IA y verificación por tarea.</li>
+      </ul>
+      <div class="stack-tags"><span>SQL Server</span><span>Python</span><span>dbt</span><span>SAP B1</span><span>pytest</span><span>Docker</span></div>
+    </article>
+
+    <article class="project featured" data-tags="saas ia">
+      <div class="project-head">
+        <span class="tag">SaaS · Salud</span>
+        <span class="date">2026</span>
+      </div>
+      <h3>Dental Zen: historia clínica odontológica</h3>
+      <p>SaaS multi-clínica para consultorios dentales en Bolivia: cada clínica es un tenant con una o más sedes. Odontograma, periodontograma, agenda, estudios adjuntos, plan de tratamiento y funciones de IA que el odontólogo siempre revisa.</p>
+      <ul class="bullets">
+        <li>Aislamiento entre clínicas con Row Level Security en PostgreSQL.</li>
+        <li>Design system propio y prototipo del MVP.</li>
+        <li>App puente en .NET para sensores de rayos X (fase 2).</li>
+      </ul>
+      <div class="stack-tags"><span>FastAPI</span><span>PostgreSQL</span><span>React</span><span>TypeScript</span><span>Docker</span></div>
+    </article>
+
+    <article class="project" data-tags="saas bots">
+      <div class="project-head">
+        <span class="tag">Tiempo real</span>
+        <span class="date">2026</span>
+      </div>
+      <h3>LiveandoBO: alertas para TikTok LIVE</h3>
+      <p>Alertas y widgets en tiempo real para streamers de TikTok LIVE, en OBS. Multi-tenant: un solo despliegue sirve a todos los streamers.</p>
+      <ul class="bullets">
+        <li>Arquitectura de servicios: API, worker con motor de reglas, gateway WebSocket y overlay sin framework.</li>
+        <li>Agregación de eventos en ventanas de 500 ms: de ~30 a ~150 lives por worker.</li>
+        <li>Seguridad frente a contenido de espectadores y animaciones sin tirones al aire.</li>
+      </ul>
+      <div class="stack-tags"><span>FastAPI</span><span>WebSockets</span><span>Redis</span><span>React</span><span>Caddy</span></div>
+    </article>
+
+    <article class="project" data-tags="saas">
+      <div class="project-head">
+        <span class="tag">Marketplace</span>
+        <span class="date">2026</span>
+      </div>
+      <h3>ContrataYa Bolivia: plataforma de reclutamiento</h3>
+      <p>Plataforma web que conecta candidatos y empresas en Bolivia. Monorepo con frontend en Next.js y API propia; el navegador nunca habla directo con la base de datos.</p>
+      <ul class="bullets">
+        <li>Contrato tipado: los tipos del frontend se generan desde el OpenAPI de la API.</li>
+        <li>Entornos local, staging y producción con secretos fuera del repositorio.</li>
+      </ul>
+      <div class="stack-tags"><span>Next.js</span><span>Tailwind</span><span>shadcn/ui</span><span>FastAPI</span><span>SQLAlchemy</span><span>Turborepo</span></div>
+    </article>
+
+    <article class="project" data-tags="bots">
+      <div class="project-head">
+        <span class="tag">WhatsApp</span>
+        <span class="date">2026</span>
+      </div>
+      <h3>Asistente de WhatsApp para una agencia de empleo</h3>
+      <p>Bot que atiende 24/7 en dos líneas (clientes y postulantes): guía la solicitud de personal, gestiona el pago con QR y comprobante, y deriva a un ejecutivo humano cuando hace falta.</p>
+      <ul class="bullets">
+        <li>n8n como único punto de contacto con Meta; Chatwoot como bandeja de atención humana.</li>
+        <li>Etiquetado de conversaciones, campañas y despliegue en VPS con HTTPS.</li>
+      </ul>
+      <div class="stack-tags"><span>WhatsApp Cloud API</span><span>n8n</span><span>Chatwoot</span><span>PostgreSQL</span><span>Docker</span></div>
+    </article>
+
+    <article class="project" data-tags="saas">
+      <div class="project-head">
+        <span class="tag">Migración</span>
+        <span class="date">2026</span>
+      </div>
+      <h3>Backoffice de postulantes y CVs en PDF</h3>
+      <p>Migración de una app ASP.NET Core MVC + SQL Server a React + Supabase para gestionar postulantes de personal doméstico y generar sus CVs en PDF con la marca de la agencia.</p>
+      <ul class="bullets">
+        <li>Seguridad por políticas RLS, registro cerrado y storage de fotos.</li>
+        <li>Módulo de seguimiento de clientes y tests de la lógica de negocio.</li>
+      </ul>
+      <div class="stack-tags"><span>React</span><span>Mantine</span><span>Supabase</span><span>react-pdf</span><span>Cloudflare Pages</span></div>
+    </article>
+
+    <article class="project" data-tags="ia bots">
+      <div class="project-head">
+        <span class="tag">Antifraude</span>
+        <span class="date">2025–2026</span>
+      </div>
+      <h3>Validación automática de documentos para créditos</h3>
+      <p>Valida los documentos que presentan los clientes para ampliar su línea de crédito y reduce el fraude documental.</p>
+      <ul class="bullets">
+        <li>OCR con Google Vision, lectura de QR y verificación contra sitios oficiales con Playwright.</li>
+        <li>Análisis forense de imagen (ELA) y motor de reglas con puntaje de riesgo 0–1000.</li>
+        <li>Aprobación automática o derivación a revisión manual.</li>
+      </ul>
+      <div class="stack-tags"><span>Python</span><span>FastAPI</span><span>Google Vision</span><span>Playwright</span><span>OpenCV</span><span>n8n</span></div>
+    </article>
+
+    <article class="project" data-tags="ia">
+      <div class="project-head">
+        <span class="tag">IA generativa</span>
+        <span class="date">2025–2026</span>
+      </div>
+      <h3>Catalogación de productos con IA</h3>
+      <p>Genera descripciones y fichas técnicas de productos automáticamente: busca el producto en la web, extrae el contenido y lo sintetiza con Gemini.</p>
+      <ul class="bullets">
+        <li>17 categorías con atributos específicos (hasta 31 por categoría).</li>
+        <li>Procesamiento asíncrono con colas, API REST y sincronización programada.</li>
+      </ul>
+      <div class="stack-tags"><span>Python</span><span>FastAPI</span><span>Gemini</span><span>n8n</span><span>PostgreSQL</span></div>
+    </article>
+
+    <article class="project" data-tags="bots">
+      <div class="project-head">
+        <span class="tag">Experiencia de cliente</span>
+        <span class="date">2026</span>
+      </div>
+      <h3>Microservicio de encuestas NPS por WhatsApp</h3>
+      <p>Recibe eventos de compra desde varios sistemas, envía encuestas NPS por WhatsApp, registra las respuestas y las sincroniza con Zoho CRM.</p>
+      <ul class="bullets">
+        <li>Ingesta idempotente con cooldown, tokens por sistema emisor y trazabilidad por evento.</li>
+        <li>Reintentos, endpoints de dashboard y documentación con diagramas C4.</li>
+      </ul>
+      <div class="stack-tags"><span>FastAPI</span><span>PostgreSQL</span><span>Alembic</span><span>Zoho CRM</span><span>Docker</span></div>
+    </article>
+
+    <article class="project" data-tags="datos ia">
+      <div class="project-head">
+        <span class="tag">BI</span>
+        <span class="date">2026</span>
+      </div>
+      <h3>Indicadores de gestión de categorías</h3>
+      <p>Nueve KPIs con definición oficial para la gestión de categorías de un retailer: GMROI, venta y margen contra meta, margen sobre costo de reposición, disponibilidad, salud del inventario, OTIF y surtido por matriz BCG.</p>
+      <ul class="bullets">
+        <li>Metas y alertas por SKU, listas para que un asistente de IA proponga acciones.</li>
+      </ul>
+      <div class="stack-tags"><span>dbt</span><span>SQL Server</span><span>Slim4</span></div>
+    </article>
+
+    <article class="project" data-tags="saas">
+      <div class="project-head">
+        <span class="tag">Gamificación</span>
+        <span class="date">2026</span>
+      </div>
+      <h3>App de pronósticos del Mundial 2026</h3>
+      <p>Campaña gamificada para clientes de retail: los pronósticos se ganan con compras. PWA mobile-first con clasificados por grupo y resultados por partido con puntos según la probabilidad.</p>
+      <div class="stack-tags"><span>Next.js</span><span>Tailwind</span><span>FastAPI</span><span>PWA</span></div>
+    </article>
+
+    <article class="project" data-tags="saas">
+      <div class="project-head">
+        <span class="tag">RR.HH.</span>
+        <span class="date">2026</span>
+      </div>
+      <h3>BoliviaHR-Core: gestión de recursos humanos</h3>
+      <p>Sistema de RR.HH. para empresas bolivianas: kardex, asistencia con turnos y horas extra, vacaciones, contratos y roles.</p>
+      <div class="stack-tags"><span>FastAPI</span><span>Arquitectura hexagonal</span><span>Next.js</span><span>PostgreSQL</span></div>
+    </article>
+
+  </div>
+
+  <h3 class="sub-title">Otros proyectos</h3>
+  <ul class="mini-list">
+    <li><strong>Nuvora</strong>: plataforma multi-tenant de automatización conversacional para WhatsApp e Instagram (FastAPI, Next.js, workers, n8n).</li>
+    <li><strong>Bot de trading</strong>: bot modular para Binance Futures con modos paper, testnet y real (Python, FastAPI, PostgreSQL, Redis).</li>
+    <li><strong>Sitio de J&amp;K Software Solutions</strong>: web corporativa con modo claro y oscuro y design system propio (Vite).</li>
+  </ul>
+</section>
+
+<section id="stack" class="section wrap">
+  <h2 class="section-title">Stack</h2>
+  <div class="grid grid-4 stack-grid">
+    <div><h4>Backend</h4><p>Python · FastAPI · SQLAlchemy · Alembic · Node.js · ASP.NET</p></div>
+    <div><h4>Frontend</h4><p>React · Next.js · TypeScript · Tailwind · shadcn/ui · Mantine · Vite</p></div>
+    <div><h4>Datos</h4><p>PostgreSQL · SQL Server · dbt · Redis · Supabase · SAP Business One</p></div>
+    <div><h4>IA y automatización</h4><p>Gemini · Google Vision · n8n · Chatwoot · WhatsApp Cloud API · Playwright · Claude Code</p></div>
+    <div><h4>Infraestructura</h4><p>Docker · Caddy · Cloudflare · Render · VPS · GitHub Actions</p></div>
+    <div><h4>Integraciones</h4><p>Meta · Zoho CRM · Binance · Slimstock</p></div>
+    <div><h4>Calidad</h4><p>pytest · Vitest · ruff · mypy · sqlfluff · e2e</p></div>
+    <div><h4>Forma de trabajo</h4><p>Specs antes de código · Git y PRs · Documentación · Desarrollo asistido por IA</p></div>
+  </div>
+</section>
+
+<section class="section wrap">
+  <h2 class="section-title">Cómo trabajo</h2>
+  <ol class="steps">
+    <li><span>01</span><h4>Entender el negocio</h4><p>Una llamada para entender el problema, los usuarios y qué significa “terminado”.</p></li>
+    <li><span>02</span><h4>Diseñar antes de programar</h4><p>Propuesta de arquitectura, alcance del MVP y plazos claros, por escrito.</p></li>
+    <li><span>03</span><h4>Entregas cortas</h4><p>Avances que puedes probar cada semana, con el código en tu repositorio.</p></li>
+    <li><span>04</span><h4>Producción y traspaso</h4><p>Despliegue, documentación y acompañamiento para que tu equipo lo opere.</p></li>
+  </ol>
+</section>
+
+<section id="contacto" class="section wrap contact">
+  <h2>¿Tienes un proyecto en mente?</h2>
+  <p>Cuéntame qué necesitas y te respondo con una propuesta.</p>
+  <div class="hero-cta center">
+    <a href="https://github.com/codeman30000" class="btn" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</section>
+
+</main>
+
+<footer class="wrap footer">
+  <p>© 2026 Juan Víctor Zelaya · Desarrollador full-stack y de datos · Bolivia</p>
+</footer>
+
+<script>
+  const chips = document.querySelectorAll('.chip');
+  const cards = document.querySelectorAll('.project');
+  chips.forEach(c => c.addEventListener('click', () => {
+    chips.forEach(x => x.classList.remove('active'));
+    c.classList.add('active');
+    const f = c.dataset.filter;
+    cards.forEach(card => {
+      card.hidden = !(f === 'all' || card.dataset.tags.split(' ').includes(f));
+    });
+  }));
+</script>
+</body>
+</html>
